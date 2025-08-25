@@ -1,0 +1,2 @@
+# No external Python packages required for svg-batch-trimmer.
+# Inkscape must be installed and available on PATH.
